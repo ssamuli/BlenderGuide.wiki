@@ -6,4 +6,10 @@ I always forget the most basic commands and need to google them again and again 
 `Shift-C`
 
 ### Measure 3D object size
-Select object and push `N`, see dimensions in the transform panel.
+`N` while in object mode, you will see dimensions in the transform panel.
+
+### Toggle Edit / Object mode
+`Tab`
+
+### Select all / deselect all
+`A`
