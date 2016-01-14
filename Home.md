@@ -10,6 +10,7 @@ I always forget the most basic commands and need to google them again and again 
 ### Reset 3D cursor position
 `Shift-C`
 
+## Objects
 ### Measure 3D object size
 `N` while in object mode, you will see dimensions in the transform panel.
 
