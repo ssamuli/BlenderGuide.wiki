@@ -19,3 +19,9 @@ I always forget the most basic commands and need to google them again and again 
 
 ### Select all / deselect all
 `A`
+
+### Select faces around
+`Ctrl+Shift+Alt+F` and then adjust the "sharpness" angle.
+
+
+
