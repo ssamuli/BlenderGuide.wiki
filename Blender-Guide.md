@@ -20,8 +20,10 @@ I always forget the most basic commands and need to google them again and again 
 
 ### Select faces around
 `Ctrl+Shift+Alt+F` and then adjust the "sharpness" angle.
+
 ![Select faces around "Ctrl+Shift+Alt+F"](https://raw.githubusercontent.com/ssamuli/BlenderGuide/master/images/select_faces_around.png)
 
 ### Bridge faces together
 Select faces to bridge + `W` + "Bridge edge loops"
 
+![Select faces to bridge + `W` + "Bridge edge loops"](https://raw.githubusercontent.com/ssamuli/BlenderGuide/master/images/bridge_edge_loops.png)
