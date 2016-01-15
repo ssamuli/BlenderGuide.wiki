@@ -22,5 +22,6 @@ I always forget the most basic commands and need to google them again and again 
 `Ctrl+Shift+Alt+F` and then adjust the "sharpness" angle.
 ![Select faces around "Ctrl+Shift+Alt+F"](https://raw.githubusercontent.com/ssamuli/BlenderGuide/master/images/select_faces_around.png)
 
-
+### Bridge faces together
+Select faces to bridge + `W` + "Bridge edge loops"
 
