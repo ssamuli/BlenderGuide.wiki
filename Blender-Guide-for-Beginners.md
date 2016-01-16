@@ -35,6 +35,6 @@ In the right hand panel, under the scene tab.
 ### Bridge faces together
 Select faces to bridge + `W` + "Bridge edge loops".
 
-In the screenshot below the object was broken (there were double vertices hiding inside the shape and they are not connected, resulting in a ugly render). I selected four of those 8 vertices, pulled them away from the other 4, then selected the opposing faces, and bridged them together.
+In the screenshot below the object was broken (there were double vertices hiding inside the shape and they were not connected, resulting in a ugly render). I selected four of those 8 vertices, pulled them away from the other 4, then selected the opposing faces, and bridged them together.
 
 ![Select faces to bridge + `W` + "Bridge edge loops"](https://raw.githubusercontent.com/ssamuli/BlenderGuide/master/images/bridge_edge_loops.png)
