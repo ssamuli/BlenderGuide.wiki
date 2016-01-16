@@ -1,4 +1,13 @@
-I always forget the most basic commands and need to google them again and again when I come back to blender. I'll collect those answers and links here from now on. 
+I don't use blender every day, so every time I come back I've forgotten some of the most basic commands and need to google them again and watch some lengthy videos to find out simple answers.
+
+To save time in the future I'll collect those answers here, in a very condensed format, accompanied by screenshots when needed.
+
+## Interface
+
+### Change to metric units
+In the right hand panel, under the scene tab.
+
+<img src="https://raw.githubusercontent.com/ssamuli/BlenderGuide/master/images/units.png" width="300">
 
 ## View
 
